@@ -1,0 +1,74 @@
+Lexica
+Entrada: arquivo
+Saida: Tokens
+Erros: escrita errada
+Come espaços em branco e comentários
+Automatos pode perceber quando o token acaba, mas as vezes tem que devolver 1 caracter
+Adição de estados extras no automato para identificar erros
+Palavras reservadas identificadas por tabela
+Lexer or scanner
+
+Sintatica
+ASD (Analise Sintatica Descendente)
+Retrocesso = ruim
+Para eliminar retrocessos:
+	Não recursivas a esquerda
+	Começar por terminais
+	Não haver 2 regras que começem pelo mesmo terminal
+melhoria:
+	Pode começar por não terminais se os conjuntos P forem disjuntos
+São chamadas LL(1)
+
+Preditiva recursiva
+Procedimentos para ir consumindo a cadeia
+Procedimentos gerados através de grafos
+é importante reescrever a gramatica para remover recursão direta a esquerda
+
+Preditiva Não Recursiva
+Pilha com símbolo inicial
+Cadeia com entrada
+Ir expandindo pilha de acordo com a tabela e dando match nos terminais iguais
+Tabela construída com os primeiros
+se 0 está em Primeiro, adicione a regra em todo Seguidor
+
+Parser
+shift-reduce com a permutação de ponto
+
+Tratamento de erros
+Modo Panico (token de sincronização)
+	Procurar seguidor ou seguidor do pai
+	Feito no Erro do procedimento, é passado ({S}+S)
+	Feito em falhas na pilha
+		(fim de cadeia) ou (cadeia = Seguidor do topo da pilha) = desempilhar
+		outro erro = encontrar símbolo de sincronização ({P}+{S})
+Recuperação de frases, aplicadas diretamente na entrada
+Produção de erro, criar regras para identificar erros
+
+ASA (Analise Sintatica Ascendente)
+Empilhar e reduzir
+Precedencia de operadores
+Tabela com cadeia em cima e pilha em baixo
+Coloca o sinal antes de cada passo
+Construção da tabela
+Remover ambiguidade e determinar primeiros e últimos terminais
+a < Primeiro(X) em aX e Ultimo(x) > b em Xb
+aXb, a = b
+$ < Primeiro(S) e Ultimo(S) > $
+
+LR
+LR(k), k lookahead, pilha com estados?
+Se ação = empilhar, empilha entrada + estado indicado na tabela
+Se ação = reduzir, desempilha e depois empilha o reduzido + estado da tabela
+
+3 técnicas para a tabela
+SLR
+	baseado no conjunto canônico LR(0)
+		permutação de pontos, posição do ponto indica regras extras e transições são baseadas nas regras
+LALR
+LR canônico
+
+Semantico
+Conjunto de regras que realmente tem lógica agora, bases, soma, atribuição
+grafo de dependências de atributos, pego das regras e meio na raça
+Da pra botar sub-rotinas nas tabelas de símbolos, identificar erros
+botar erros no grafo usando dados da tabela
