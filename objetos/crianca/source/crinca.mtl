@@ -1,0 +1,45 @@
+# Blender 5.1.0 MTL File: 'skel-fin2.blend'
+# www.blender.org
+
+newmtl MAT_Child02_0.001
+Ns 58.037193
+Ka 1.000000 1.000000 1.000000
+Ks 0.818182 0.818182 0.818182
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/jorge/Downloads/13-pratica (2)/objetos/crianca/tex/body-tex.png
+map_Bump -bm 1.000000 C:/Users/jorge/Downloads/13-pratica (2)/objetos/crianca/tex/body-NOR.png
+
+newmtl MAT_Child02_Braids_0
+Ns 3.491736
+Ka 1.000000 1.000000 1.000000
+Ks 0.859091 0.859091 0.859091
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/jorge/Downloads/13-pratica (2)/objetos/crianca/tex/fabric-tex-v2.png
+map_Bump -bm 1.000000 C:/Users/jorge/Downloads/13-pratica (2)/objetos/crianca/tex/fabric-nor-v3.png
+
+newmtl Material.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/jorge/Downloads/13-pratica (2)/objetos/crianca/tex/hair-tex-v2.png
+map_Bump -bm 1.000000 C:/Users/jorge/Downloads/13-pratica (2)/objetos/crianca/tex/hair-nor-v1.png
+
+newmtl Material.003
+Ns 1000.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1

@@ -1,0 +1,255 @@
+# Blender 5.1.0 MTL File: 'None'
+# www.blender.org
+
+newmtl Material.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd bark_willow_diff_4k.jpg
+map_Bump -bm 1.000000 bark_willow_nor_gl_4k_exr.png
+
+newmtl Material.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s 0.40000004 1 1 rough_wood_diff_4k.jpg
+map_Bump -s 0.40000004 1 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 1.1000012 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 1.1000012 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.004
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 1.1000012 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 1.1000012 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.005
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 1.1000012 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 1.1000012 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.006
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd rough_wood_diff_4k.jpg
+map_Bump -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.007
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s 0.40000004 1 1 rough_wood_diff_4k.jpg
+map_Bump -s 0.40000004 1 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.008
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd rough_wood_diff_4k.jpg
+map_Bump -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.009
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.6 2.6999996 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.6 2.6999996 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.010
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd bark_willow_diff_4k.jpg
+map_Bump -bm 1.000000 bark_willow_nor_gl_4k_exr.png
+
+newmtl Material.011
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 1.4000013 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 1.4000013 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.012
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 0.7000011 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 0.7000011 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.013
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 0.7000011 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 0.7000011 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.014
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.2999999 1.1000012 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.2999999 1.1000012 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.015
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 1.1000012 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 1.1000012 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.016
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 1.1000012 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 1.1000012 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.017
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s 1 1.4000001 1 rough_wood_diff_4k.jpg
+map_Bump -s 1 1.4000001 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.018
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.099999905 1.2000012 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.099999905 1.2000012 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.019
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s -0.5999999 0.5000011 1 rough_wood_diff_4k.jpg
+map_Bump -s -0.5999999 0.5000011 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.020
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s 1 1.2 1 reed_roof_03_diff_4k.jpg
+map_Bump -s 1 1.2 1 -bm 1.000000 reed_roof_03_nor_gl_4k.png
+
+newmtl Material.021
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd -s 1 1.4000001 1 rough_wood_diff_4k.jpg
+map_Bump -s 1 1.4000001 1 -bm 1.000000 rough_wood_nor_gl_4k_exr.png
+
+newmtl Material.022
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd reed_roof_03_diff_4k.jpg
+map_Bump -bm 1.000000 reed_roof_03_nor_gl_4k_exr.png
+
+newmtl Material.023
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd cracked_red_ground_diff_4k.jpg
+map_Bump -bm 1.000000 cracked_red_ground_nor_gl_4k.png
